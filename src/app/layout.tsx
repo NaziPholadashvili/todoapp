@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Todo App",
-  description: "A simple todo app built with Next.js",
+  title: "TaskFlow – Todo Board",
+  description: "A Jira-style todo board built with Next.js",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
