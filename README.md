@@ -2,7 +2,7 @@
 
 A Jira-style todo board built with [Next.js](https://nextjs.org), React and Tailwind CSS.
 
-**Live site:** https://todoapp1-cyan.vercel.app
+**Live site:** https://todoappnew-beta.vercel.app
 
 ## Features
 
